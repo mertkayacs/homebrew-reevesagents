@@ -1,8 +1,8 @@
 class Reevesagents < Formula
   desc "Local tmux-first workspace manager for AI CLI agents"
   homepage "https://github.com/mertkayacs/reevesagents"
-  url "https://registry.npmjs.org/reevesagents/-/reevesagents-2.5.0.tgz"
-  sha256 "37eb0baffa4273c45a7f530c21438de189386f21b69c9ed38045f75c0fcc79c4"
+  url "https://registry.npmjs.org/reevesagents/-/reevesagents-2.6.0.tgz"
+  sha256 "7225a7b3530f5e0da58eff50eef528aac4e36f957f7ea1238196c8c2af8c021f"
   license "Apache-2.0"
 
   depends_on "node"
