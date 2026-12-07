@@ -34,6 +34,10 @@
 
 This tap installs ReevesAgents, a local workspace that runs AI coding CLIs side by side in tmux, with Homebrew. The formula installs the `reevesagents` npm package and pulls in `node` and `tmux`. The main repository's post-publish workflow bumps it after an npm release, and since 1.7.0 every bump has landed within five minutes of the release. A daily workflow in this tap catches up when a bump is missing, and it only commits after `brew install` and `brew test` pass.
 
+<p align="center">
+  <a href="https://github.com/mertkayacs/homebrew-reevesagents/graphs/contributors"><img src="https://contrib.rocks/image?repo=mertkayacs/homebrew-reevesagents" alt="Avatars of the people who contributed to ReevesAgents"></a>
+</p>
+
 ---
 
 ## Why homebrew-reevesagents
