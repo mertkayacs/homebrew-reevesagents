@@ -5,15 +5,16 @@ on:
   push:
   pull_request:
 
+permissions:
+  contents: read
+
 jobs:
   formula:
     runs-on: ubuntu-latest
-
     steps:
-      - uses: actions/checkout@v4
-
-      - uses: Homebrew/actions/setup-homebrew@main
-
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: Homebrew/actions/setup-homebrew@b5774e604ae5b43db5b6eb59a831cb604f1ce660 # main (2026-12-04)
       - run: brew install --build-from-source mertkayacs/reevesagents/reevesagents
-
       - run: brew test mertkayacs/reevesagents/reevesagents
